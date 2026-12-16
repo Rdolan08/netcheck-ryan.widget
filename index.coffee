@@ -1,4 +1,4 @@
-command: "/bin/bash -lc '/Users/ryandolan/ping_widget_output.sh 2>&1'"
+command: "/bin/bash -c 'if [ -x \"$HOME/ping_widget_output.sh\" ]; then exec \"$HOME/ping_widget_output.sh\"; else exec /bin/bash \"$HOME/Library/Application Support/Übersicht/widgets/netcheck-ryan.widget/ping_widget_output.sh\"; fi'"
 refreshFrequency: 300000  # every 5 minutes
 
 style: """
